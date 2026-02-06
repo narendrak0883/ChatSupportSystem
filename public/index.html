@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Support System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Login Screen -->
+        <div id="loginScreen" class="screen">
+            <div class="login-box">
+                <h1>Chat Support System</h1>
+                <p>Enter your details to join the chat</p>
+                <form id="loginForm">
+                    <input 
+                        type="text" 
+                        id="usernameInput" 
+                        placeholder="Enter your name" 
+                        required 
+                        maxlength="20"
+                        autocomplete="off"
+                    >
+                    <select id="roleSelect">
+                        <option value="user">Customer</option>
+                        <option value="agent">Support Agent</option>
+                    </select>
+                    <button type="submit">Join Chat</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Chat Screen -->
+        <div id="chatScreen" class="screen hidden">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>Chat Support</h2>
+                    <div class="user-info">
+                        <span id="currentUser"></span>
+                        <span class="badge" id="userRole"></span>
+                    </div>
+                </div>
+
+                <div id="messagesContainer" class="messages-container">
+                    <!-- Messages will be inserted here -->
+                </div>
+
+                <div id="typingIndicator" class="typing-indicator hidden">
+                    <span></span>
+                </div>
+
+                <div class="input-container">
+                    <input 
+                        type="text" 
+                        id="messageInput" 
+                        placeholder="Type your message..." 
+                        autocomplete="off"
+                    >
+                    <button id="sendButton">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
