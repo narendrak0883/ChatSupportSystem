@@ -18,7 +18,7 @@ const userRoleSpan = document.getElementById('userRole');
 const typingIndicator = document.getElementById('typingIndicator');
 
 // Initialize WebSocket connection
-function initWebSocket() {
+function initWebSocket(onConnected) {
     const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
     const wsUrl = `${protocol}//${window.location.host}`;
     
@@ -26,6 +26,9 @@ function initWebSocket() {
 
     ws.onopen = () => {
         console.log('Connected to chat server');
+        if (onConnected) {
+            onConnected();
+        }
     };
 
     ws.onmessage = (event) => {
@@ -95,6 +98,7 @@ function displayMessage(data) {
 
     const textDiv = document.createElement('div');
     textDiv.className = 'message-text';
+    // Using textContent instead of innerHTML to prevent XSS attacks
     textDiv.textContent = data.text;
 
     messageDiv.appendChild(headerDiv);
@@ -162,26 +166,22 @@ loginForm.addEventListener('submit', (e) => {
 
     if (!username) return;
 
-    // Initialize WebSocket and join chat
-    initWebSocket();
+    // Initialize WebSocket and wait for connection before joining
+    initWebSocket(() => {
+        // Send join message after connection is established
+        ws.send(JSON.stringify({
+            type: 'join',
+            username: username,
+            role: role
+        }));
 
-    // Wait for connection before sending join message
-    setTimeout(() => {
-        if (ws.readyState === WebSocket.OPEN) {
-            ws.send(JSON.stringify({
-                type: 'join',
-                username: username,
-                role: role
-            }));
-
-            // Update UI
-            currentUserSpan.textContent = username;
-            userRoleSpan.textContent = role;
-            loginScreen.classList.add('hidden');
-            chatScreen.classList.remove('hidden');
-            messageInput.focus();
-        }
-    }, 500);
+        // Update UI
+        currentUserSpan.textContent = username;
+        userRoleSpan.textContent = role;
+        loginScreen.classList.add('hidden');
+        chatScreen.classList.remove('hidden');
+        messageInput.focus();
+    });
 });
 
 // Handle send button click

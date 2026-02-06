@@ -2,6 +2,7 @@ const express = require('express');
 const http = require('http');
 const WebSocket = require('ws');
 const path = require('path');
+const crypto = require('crypto');
 
 const app = express();
 const server = http.createServer(app);
@@ -14,12 +15,35 @@ app.use(express.static(path.join(__dirname, 'public')));
 const clients = new Map();
 let messageId = 0;
 
+// Sanitize text input to prevent XSS
+function sanitizeText(text) {
+    if (typeof text !== 'string') return '';
+    // Remove any HTML tags multiple times to handle nested tags
+    let sanitized = text;
+    let previousLength;
+    do {
+        previousLength = sanitized.length;
+        sanitized = sanitized.replace(/<[^>]*>/g, '');
+    } while (sanitized.length !== previousLength);
+    
+    // Also escape special characters
+    sanitized = sanitized
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#x27;');
+    
+    // Limit length
+    return sanitized.substring(0, 1000).trim();
+}
+
 // WebSocket connection handler
 wss.on('connection', (ws) => {
     console.log('New client connected');
     
-    // Generate unique client ID
-    const clientId = Date.now() + Math.random();
+    // Generate unique client ID using crypto
+    const clientId = crypto.randomUUID();
     clients.set(clientId, { ws, username: null, role: 'user' });
 
     // Send connection acknowledgment
@@ -73,8 +97,9 @@ wss.on('connection', (ws) => {
 function handleJoin(clientId, message) {
     const client = clients.get(clientId);
     if (client) {
-        client.username = message.username || `User${clientId}`;
-        client.role = message.role || 'user';
+        // Sanitize username
+        client.username = sanitizeText(message.username) || `User${clientId.substring(0, 8)}`;
+        client.role = message.role === 'agent' ? 'agent' : 'user';
         
         // Notify all clients about new user
         broadcastSystemMessage(`${client.username} has joined the chat`);
@@ -96,12 +121,18 @@ function handleMessage(clientId, message) {
         return;
     }
 
+    // Sanitize message text
+    const sanitizedText = sanitizeText(message.text);
+    if (!sanitizedText) {
+        return;
+    }
+
     const chatMessage = {
         type: 'message',
         id: ++messageId,
         username: client.username,
         role: client.role,
-        text: message.text,
+        text: sanitizedText,
         timestamp: new Date().toISOString()
     };
 
