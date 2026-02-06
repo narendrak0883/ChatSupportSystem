@@ -1,0 +1,11 @@
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\bin\Debug\net8.0\ChatSupport.Core.deps.json
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\bin\Debug\net8.0\ChatSupport.Core.dll
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\bin\Debug\net8.0\ChatSupport.Core.pdb
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\ChatSupport.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\ChatSupport.Core.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\ChatSupport.Core.AssemblyInfo.cs
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\ChatSupport.Core.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\ChatSupport.Core.dll
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\refint\ChatSupport.Core.dll
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\ChatSupport.Core.pdb
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Core\obj\Debug\net8.0\ref\ChatSupport.Core.dll

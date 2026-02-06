@@ -1,0 +1,146 @@
+[
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.ChatSessionController",
+    "Method": "CreateSession",
+    "RelativePath": "api/chat/session",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.ChatSessionController",
+    "Method": "EndSession",
+    "RelativePath": "api/chat/session/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.ChatSessionController",
+    "Method": "GetSession",
+    "RelativePath": "api/chat/session/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.ChatSessionController",
+    "Method": "PollSession",
+    "RelativePath": "api/chat/session/{id}/poll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "GetAgentStatus",
+    "RelativePath": "api/status/agents",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "ActivateOverflow",
+    "RelativePath": "api/status/overflow/activate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "DeactivateOverflow",
+    "RelativePath": "api/status/overflow/deactivate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "GetQueueStatus",
+    "RelativePath": "api/status/queue",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "GetShiftStatus",
+    "RelativePath": "api/status/shift",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "GetTimeSettings",
+    "RelativePath": "api/status/time",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "SetTimeSettings",
+    "RelativePath": "api/status/time",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ChatSupport.Core.DTOs.SetTimeSettingsRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatSupport.Api.Controllers.StatusController",
+    "Method": "ResetTimeSimulation",
+    "RelativePath": "api/status/time/reset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

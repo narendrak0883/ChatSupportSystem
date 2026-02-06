@@ -1,0 +1,15 @@
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\bin\Debug\net8.0\ChatSupport.Infrastructure.deps.json
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\bin\Debug\net8.0\ChatSupport.Infrastructure.dll
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\bin\Debug\net8.0\ChatSupport.Infrastructure.pdb
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\bin\Debug\net8.0\ChatSupport.Core.dll
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\bin\Debug\net8.0\ChatSupport.Core.pdb
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupport.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupport.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupport.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupport.Infrastructure.AssemblyInfo.cs
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupport.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupp.CF9B2592.Up2Date
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupport.Infrastructure.dll
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\refint\ChatSupport.Infrastructure.dll
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ChatSupport.Infrastructure.pdb
+C:\Users\ADMIN\Downloads\ChatSupportSystem\ChatSupportSystem\src\ChatSupport.Infrastructure\obj\Debug\net8.0\ref\ChatSupport.Infrastructure.dll
