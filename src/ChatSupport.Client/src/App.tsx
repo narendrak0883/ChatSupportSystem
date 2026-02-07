@@ -5,9 +5,12 @@ import { AgentStatus } from './components/AgentStatus';
 import { setApiBaseUrl } from './services/api';
 import './App.css';
 
+// Get API URL from environment variable or use default
+const DEFAULT_API_URL = import.meta.env.VITE_API_URL || 'https://localhost:7001/api';
+
 function App() {
   const [refreshTrigger, setRefreshTrigger] = useState(0);
-  const [apiUrl, setApiUrl] = useState('http://localhost:5263/api');
+  const [apiUrl, setApiUrl] = useState(DEFAULT_API_URL);
 
   const handleSessionChange = useCallback(() => {
     setRefreshTrigger(prev => prev + 1);
@@ -29,7 +32,7 @@ function App() {
             type="text"
             value={apiUrl}
             onChange={(e) => handleApiUrlChange(e.target.value)}
-            placeholder="http://localhost:5263/api"
+            placeholder="https://localhost:7001/api"
           />
         </div>
       </header>

@@ -10,7 +10,8 @@ import type {
   SetTimeSettingsRequest
 } from '../types';
 
-const API_BASE_URL = 'http://localhost:5263/api';
+// Use environment variable or fallback to default
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://localhost:7001/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

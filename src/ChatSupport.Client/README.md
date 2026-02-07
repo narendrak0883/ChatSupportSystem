@@ -1,4 +1,65 @@
-# React + TypeScript + Vite
+# Chat Support Client
+
+A React + TypeScript + Vite frontend for the Chat Support Queue Management System.
+
+## Quick Start
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Configure API URL
+
+The client needs to connect to the .NET API. There are **two ways** to configure this:
+
+#### Option A: Environment Variable (Recommended)
+
+Create a `.env.local` file in this directory:
+
+```bash
+# Copy the example file
+cp .env.example .env.local
+
+# Edit .env.local and set your API URL
+VITE_API_URL=https://localhost:7001/api
+```
+
+> **Note:** `.env.local` is gitignored and won't be committed to the repository.
+
+#### Option B: Change URL in the UI
+
+You can also change the API URL directly in the browser using the input field in the header.
+
+### 3. Run the client
+
+```bash
+npm run dev
+```
+
+The client will start at `http://localhost:5173`
+
+## Common API URLs
+
+Depending on how you run the .NET API, use one of these URLs:
+
+| Launch Profile | API URL |
+|---------------|---------|
+| https (default) | `https://localhost:7001/api` |
+| http | `http://localhost:5263/api` |
+| IIS Express | Check `launchSettings.json` |
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run lint` - Run ESLint
+- `npm run preview` - Preview production build
+
+---
+
+## Technical Details
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
